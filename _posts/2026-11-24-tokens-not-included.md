@@ -8,6 +8,10 @@ tags: [ai-agents, claude-code, data-visualization, open-source]
 author: JuanjoFuchs
 permalink: /blog/tokens-not-included
 image: /assets/2026-11-24-tni-hero.jpg
+series: tokens-not-included
+series_order: 1
+series_title: "Tokens Not Included"
+series_blurb: "a colony where my Claude Code agents run around and operate machinery."
 ---
 
 <div style="max-width: 100%; margin: 0 auto;">
@@ -20,6 +24,7 @@ image: /assets/2026-11-24-tni-hero.jpg
     </video>
   </div>
 </div>
+{% include series-nav.html %}
 
 I made this realtime viewer for my Claude Code agents, inspired by [Oxygen Not Included](https://www.klei.com/games/oxygen-not-included). I've been experimenting with parsing Claude Code's session logs and finding ways to see multiple parallel sessions work in real time, because I needed a way to see what all my agents are doing at once. Last week I wrote about the [sunflower view](https://juanjofuchs.com/blog/sunflower-view). This is Tokens Not Included, or TNI, which I've been using for around four weeks now.
 

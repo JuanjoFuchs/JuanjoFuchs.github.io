@@ -1,0 +1,4 @@
+# Display name of each series, keyed by the `series:` slug in a post's front matter.
+# _includes/series-nav.html titles its box with this; a slug missing here shows as itself.
+second-brain: Building Your Second Brain
+tokens-not-included: Tokens Not Included

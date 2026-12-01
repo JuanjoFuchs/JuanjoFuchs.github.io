@@ -13,7 +13,7 @@ old posts.
 {%- assign parts = site.posts | where: "series", page.series | sort: "series_order" -%}
 {%- if parts.size > 1 -%}
 <aside class="series-nav">
-  <p class="series-nav__title"><strong>Building Your Second Brain</strong> — the series so far:</p>
+  <p class="series-nav__title"><strong>{{ site.data.series[page.series] | default: page.series }}</strong> — the series so far:</p>
   <ol>
   {%- for part in parts -%}
     {%- if part.url == page.url -%}
