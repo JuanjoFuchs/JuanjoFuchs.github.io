@@ -149,6 +149,7 @@ I'm still working on how to open source TNI. In the meantime, I'm sharing these 
 I'm also exploring a way of understanding an agent's history by drawing each agent as a [spacetime worm](https://www.instagram.com/reels/DdaH9kpg4iA/). Now that we can see agents move physically through space and time, I believe there must be a way of tracing an agent's behavior using this technique, but I haven't yet been able to make it look as nice as that video. If I figure it out, I'll show it in a later post.
 
 {% comment %}
+KIT_SENT: 2026-12-01T17:02:28Z
 ## Social Campaign
 CAMPAIGN: tokens-not-included-overlays_20261201
 TIMEZONE: America/New_York
@@ -160,6 +161,8 @@ MEDIA: /assets/2026-12-01-tni-overlays-social-tuesday.mp4
 ALT: A busy colony of agents on four floors with no overlay on, beneath a title band.
 
 #### LinkedIn Post
+PUBLISHED: 2026-12-01T17:02:21.481Z
+
 With several agents running, where is the spend going, and which agent is burning the most tokens? Tokens Not Included, my colony viewer for Claude Code agents, only showed what was happening right now. I had to be watching to catch the agents doing something, and it didn't show tokens or spend. I've added overlays to see that data at a glance.
 
 These are ideas I'm exploring, borrowing from Oxygen Not Included's overlays, which let you inspect characteristics like temperature and power in the colony. TNI reads Claude Code's session logs to show token heat, spend as power, run time and git activity.
@@ -172,6 +175,8 @@ https://juanjofuchs.com/blog/tni-overlays
 #AIAgents #ClaudeCode #DataVisualization
 
 #### X/Twitter Thread
+PUBLISHED: 2026-12-01T17:02:28.104Z
+
 Tweet 1:
 With several agents running, where is the spend going, and which agent is burning the most tokens? My Claude Code colony viewer only showed what was happening right now, and no tokens or spend. So I've added overlays to see that data at a glance.
 
