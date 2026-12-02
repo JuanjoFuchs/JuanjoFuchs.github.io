@@ -193,25 +193,26 @@ MEDIA: /assets/2026-12-01-tni-overlays-social-wednesday.mp4
 ALT: A colony starts to glow red where agents use tokens, beneath a title band.
 
 #### LinkedIn Post
-Which agents and machines are using the most tokens right now? In Tokens Not Included, my colony viewer for Claude Code agents, token heat shows how many new tokens each agent and each machine used per minute, averaged over the last 15 minutes. As token use rises, the glow goes from dim red to bright red, then toward a white-hot core.
 
-Claude Code saves every reply from the model in a session log on my machine, and each reply comes with its token counts. TNI adds input, output and cache writes for each agent reply. I assign the token count from each reply to the next tool use the agent is performing. For example, if an agent's reply reads server.py and then runs pytest, its tokens are split evenly between those two machines. Or if the agent spent two turns thinking before doing the tool call, those counts get added up to that machine.
+I needed to keep an eye on the token burn of my agents, so over the Thanksgiving break I added a heat map overlay to TNI. Tokens Not Included, my "office" viewer for agents inspired by Oxygen Not Included, allows me to see what all my agents are doing in real time, I can see what they're reading, writing or executing live, but it didn't allow me to see how many tokens each of those actions were consuming.
 
-I toggle the overlays often, and this is the one I've been using most. With it on, I can spot an agent running hot even when it isn't one I'm working with, and check on it right away instead of finding out later.
+Are my agents writing a big file? Are they reading huge outputs from a tool call? Are they being wasteful? Claude Code writes logs for every action on my machine, and each action carries its token counts. I assign the token counts from each reply to the next tool use the agent performs, that way every token the agent spends thinking gets attributed to the tool it decided to call next. For example, if the agent spends 3 turns thinking before calling the "write" tool on a file, all those tokens get added up to the station that represents that file.
 
-https://juanjofuchs.com/blog/tni-overlays
+This is the first overlay I added to TNI and it's the one I've been using the most. With it, I can spot an agent running hot and check on it right away rather than finding out after it burned through my weekly budget.
+
+Tokens Not Included Overlays: https://juanjofuchs.com/blog/tni-overlays
 
 #AIAgents #ClaudeCode #DataVisualization
 
 #### X/Twitter Thread
 Tweet 1:
-Which agents are using the most tokens right now? Token heat in my Claude Code colony viewer shows new tokens per minute for each agent, averaged over 15 minutes, glowing from dim red to white-hot.
+I needed to keep an eye on the token burn of my agents, so over the Thanksgiving break I added a heat map overlay to TNI, my "office" viewer for agents inspired by Oxygen Not Included.
 
 Tweet 2:
-Claude Code saves every reply from the model in a session log, with its token counts. I add up input, output and cache writes, and skip the cache reads.
+Claude Code writes logs for every action on my machine, and each action carries its token counts. I assign the token counts from each reply to the next tool use the agent performs.
 
 Tweet 3:
-Heat is the overlay I use most. With it on, I can spot an agent running hot even when it isn't one I'm working with, and check on it right away. https://juanjofuchs.com/blog/tni-overlays
+It's the overlay I've been using the most. I can spot an agent running hot and check on it right away rather than finding out after it burned through my weekly budget. https://juanjofuchs.com/blog/tni-overlays
 
 ### Thursday - Spend as power
 DATE: 2026-12-03
