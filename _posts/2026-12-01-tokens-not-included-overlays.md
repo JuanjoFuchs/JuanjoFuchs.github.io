@@ -193,6 +193,8 @@ MEDIA: /assets/2026-12-01-tni-overlays-social-wednesday.mp4
 ALT: A colony starts to glow red where agents use tokens, beneath a title band.
 
 #### LinkedIn Post
+PUBLISHED: 2026-12-02T16:30:25.649Z
+
 
 I needed to keep an eye on the token burn of my agents, so over the Thanksgiving break I added a heat map overlay to TNI. Tokens Not Included, my "office" viewer for agents inspired by Oxygen Not Included, allows me to see what all my agents are doing in real time, I can see what they're reading, writing or executing live, but it didn't allow me to see how many tokens each of those actions were consuming.
 
@@ -205,6 +207,8 @@ Tokens Not Included Overlays: https://juanjofuchs.com/blog/tni-overlays
 #AIAgents #ClaudeCode #DataVisualization
 
 #### X/Twitter Thread
+PUBLISHED: 2026-12-02T16:30:32.454Z
+
 Tweet 1:
 I needed to keep an eye on the token burn of my agents, so over the Thanksgiving break I added a heat map overlay to TNI, my "office" viewer for agents inspired by Oxygen Not Included.
 
