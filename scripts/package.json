@@ -6,7 +6,8 @@
   "scripts": {
     "post": "node post-to-social-media.js",
     "post:daily": "node post-daily-social.js",
-    "linkedin:refresh": "node refresh-linkedin-token.js"
+    "linkedin:refresh": "node refresh-linkedin-token.js",
+    "test": "node --test"
   },
   "keywords": [
     "social-media",

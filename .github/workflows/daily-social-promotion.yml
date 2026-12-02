@@ -71,30 +71,11 @@ jobs:
           exit 0
         fi
 
-        EASTERN_OFFSET=$(TZ=America/New_York date +%z)
-        EASTERN_DOW=$(TZ=America/New_York date +%u)
-        EASTERN_DATE=$(TZ=America/New_York date +%F)
-        TRIGGERED_SCHEDULE="${{ github.event.schedule }}"
-
-        if [ "$EASTERN_OFFSET" = "-0400" ]; then
-          EXPECTED_SCHEDULE="0 16 * * 2-5"   # noon EDT
-        else
-          EXPECTED_SCHEDULE="0 21 * * 2-5"   # 4 PM EST
-        fi
-
-        if [ "$TRIGGERED_SCHEDULE" = "$EXPECTED_SCHEDULE" ]; then
-          echo "SHOULD_POST_DAILY_SOCIAL=true" >> "$GITHUB_ENV"
-          echo "CAMPAIGN_DATE=$EASTERN_DATE" >> "$GITHUB_ENV"
-          if [ "$EASTERN_DOW" = "2" ]; then
-            echo "SHOULD_REBUILD_JEKYLL=true" >> "$GITHUB_ENV"
-          else
-            echo "SHOULD_REBUILD_JEKYLL=false" >> "$GITHUB_ENV"
-          fi
-        else
-          echo "Skipping ${TRIGGERED_SCHEDULE} because Eastern offset is ${EASTERN_OFFSET}; expected ${EXPECTED_SCHEDULE}"
-          echo "SHOULD_POST_DAILY_SOCIAL=false" >> "$GITHUB_ENV"
-          echo "SHOULD_REBUILD_JEKYLL=false" >> "$GITHUB_ENV"
-        fi
+        # The slot must match today's Eastern offset AND the Eastern clock must be at
+        # or past that slot's own time on the same day. GitHub can run a slot a day
+        # late: on 2026-12-02 Tuesday's 21:00Z slot ran at 11:29 ET Wednesday and
+        # posted Wednesday's entry. Logic and tests: scripts/schedule-gate.js.
+        node scripts/schedule-gate.js "${{ github.event.schedule }}" >> "$GITHUB_ENV"
 
     - name: Skip when no campaign entry matches the date
       if: env.SHOULD_POST_DAILY_SOCIAL == 'true'
