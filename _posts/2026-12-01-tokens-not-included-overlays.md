@@ -225,6 +225,8 @@ MEDIA: /assets/2026-12-01-tni-overlays-social-thursday.mp4
 ALT: A colony with power cables along each floor and dollars-an-hour sockets under each machine, beneath a title band.
 
 #### LinkedIn Post
+PUBLISHED: 2026-12-03T17:02:12.195Z
+
 Where is the money going? In Tokens Not Included, my colony viewer for Claude Code agents, the power overlay shows how much each machine draws in dollars per hour at API prices. Each floor is a repository, with a cable whose color follows how much spend passes through each part of it.
 
 TNI prices every token the model is billed for, including cache reads, and assigns the cost of each reply to the next tool use the agent is performing, the same way heat does with tokens. For example, if an agent's reply reads server.py and then runs pytest, its cost is split evenly between those two machines. Or if the agent spent two turns thinking before doing the tool call, that cost gets added up to that machine.
@@ -236,6 +238,8 @@ https://juanjofuchs.com/blog/tni-overlays
 #AIAgents #ClaudeCode #DataVisualization
 
 #### X/Twitter Thread
+PUBLISHED: 2026-12-03T17:02:19.139Z
+
 Tweet 1:
 Where is the money going? The power overlay in my Claude Code colony viewer shows how much each machine draws in dollars per hour at API prices, with a cable along each repository floor.
 
