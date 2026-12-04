@@ -256,6 +256,8 @@ MEDIA: /assets/2026-12-01-tni-overlays-social-friday.mp4
 ALT: Run-time rings cover every machine, with small green ones and large orange and red ones on the commands floor.
 
 #### LinkedIn Post
+PUBLISHED: 2026-12-04T17:01:59.043Z
+
 Where are the agents spending their time? In Tokens Not Included, my colony viewer for Claude Code agents, the run-time overlay puts a ring on each machine showing the aggregated run time over the last seven days. Each colored slice shows how much of that time was spent on slow runs versus fast runs.
 
 In the clip, uv has a big red ring, about 0.2 hours this week, mostly from long runs. Compare it to a source file the agents read and edit, whose small green ring adds up to under a minute of quick calls. It makes sense for agents to spend a lot of time running scripts through python, npx and similar commands, so I'm looking for a command that doesn't make sense to run for so long.
@@ -267,6 +269,8 @@ https://juanjofuchs.com/blog/tni-overlays
 #AIAgents #ClaudeCode #DataVisualization
 
 #### X/Twitter Thread
+PUBLISHED: 2026-12-04T17:02:04.143Z
+
 Tweet 1:
 Where are my Claude Code agents spending their time? Run-time rings show each machine's run time over seven days, sliced into slow runs versus fast runs.
 
