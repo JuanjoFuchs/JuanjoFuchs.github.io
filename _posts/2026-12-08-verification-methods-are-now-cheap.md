@@ -205,6 +205,7 @@ If I were starting today, I'd write my rules in plain language first, like Rule 
 I've written about [putting taste into evals](https://juanjofuchs.com/blog/taste-debt). I now have proven methods for checking that my taste and experience are imprinted into the software in the way I expressed them at a higher abstraction level.
 
 {% comment %}
+KIT_SENT: 2026-12-08T17:02:14Z
 ## Social Campaign
 CAMPAIGN: verification-methods_20261208
 TIMEZONE: America/New_York
@@ -216,6 +217,8 @@ MEDIA: /assets/2026-12-08-verification-methods-hero-v2.mp4
 ALT: A dot climbs the six-method ladder from runtime verification to proof, with both ticket booking rules above it.
 
 #### LinkedIn Post
+PUBLISHED: 2026-12-08T17:02:11.017Z
+
 Verifying software was always hard. Writing unit tests with good coverage and integration tests took a lot of effort and time, and maintaining them was a job of its own. So we set budgets, like 80% coverage on unit tests and only on business logic.
 
 Methods like TLA+, deterministic simulation, and formal proofs were reserved for critical software in industries like aerospace and health, they were too hard and costly for regular enterprise software. Now that code generation cost has basically collapsed to zero, their cost has collapsed too. I can have an agent build checks that would've been impractical for me to write myself, and check the rules I care about across far more situations than I would test by hand.
@@ -228,6 +231,8 @@ https://juanjofuchs.com/blog/verification-methods
 #AIAgents #SoftwareTesting #FormalVerification
 
 #### X/Twitter Thread
+PUBLISHED: 2026-12-08T17:02:14.439Z
+
 Tweet 1:
 Verifying software was always hard, so we set budgets: 80% unit test coverage, only on business logic. Methods like TLA+ and formal proofs stayed in aerospace and health, too costly for regular software.
 
