@@ -249,6 +249,8 @@ MEDIA: /assets/2026-12-08-verification-methods-randomized-tests.mp4
 ALT: Ana cancels seat 12 again and frees Ben's seat; removing Eve's and Cleo's bookings leaves a replay that still fails.
 
 #### LinkedIn Post
+PUBLISHED: 2026-12-09T17:02:12.935Z
+
 Verification methods: Randomized tests. Also called property-based testing, they generate thousands of made-up scenarios at random and run them against the real code, checking the rules after every step.
 
 In my concert ticket example, Ana books seat 12 and cancels it. Then a few extra operations, including another customer booking seat 12. Then Ana cancels seat 12 again. The system frees the other customer's seat while their ticket still says "confirmed, seat 12", so the rule that every confirmed ticket has a seat breaks. Then the test simplifies the scenario, removes the operations that don't matter, replays the steps left, and the rule still breaks.
@@ -261,6 +263,8 @@ https://juanjofuchs.com/blog/verification-methods
 #PropertyBasedTesting #SoftwareTesting #AIAgents
 
 #### X/Twitter Thread
+PUBLISHED: 2026-12-09T17:02:16.791Z
+
 Tweet 1:
 Verification methods: randomized tests, also called property-based testing. They generate thousands of made-up scenarios at random, run them against the real code, and check the rules after every step.
 
