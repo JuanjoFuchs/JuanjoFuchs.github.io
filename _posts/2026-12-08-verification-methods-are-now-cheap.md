@@ -281,6 +281,8 @@ MEDIA: /assets/2026-12-08-verification-methods-tla-plus-v2.mp4
 ALT: Ana and Ben each check, then sell or refuse: six possible orders. Four break Rule A by selling seat 12 twice.
 
 #### LinkedIn Post
+PUBLISHED: 2026-12-10T17:04:17.705Z
+
 TLA stands for Temporal Logic of Actions. TLA+ is a language for writing a short, precise description of how a system should work, and having a checker run it through every possible order of events. It finds flaws in a design before any code even exists.
 
 In my concert ticket example, Ana and Ben each want seat 12. Each request checks once whether the seat is free, then sells it or refuses. If Ana finishes booking before Ben checks, Ben gets refused, which is right. But the checker also finds the race condition where both see the seat free, and the system sells it to both of them.
@@ -295,6 +297,8 @@ https://juanjofuchs.com/blog/verification-methods
 #TLAPlus #FormalVerification #AIAgents
 
 #### X/Twitter Thread
+PUBLISHED: 2026-12-10T17:04:21.646Z
+
 Tweet 1:
 TLA+ checks every order a system's steps can run in, before any code exists. In my ticket example, it finds the race condition where Ana and Ben both see seat 12 free and both buy it.
 
