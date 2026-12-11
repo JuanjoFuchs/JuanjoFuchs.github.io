@@ -1,0 +1,86 @@
+---
+layout: base
+---
+{%- comment -%}
+  The home page. One main action, Work with me, which goes to /consulting/;
+  subscribing is second and uses the footer form. Posts take two thirds of the
+  width and open source one third, newest project first. The full post list is /blog/, the projects /open-source/.
+{%- endcomment -%}
+<div class="landing-home">
+
+  <section class="lh-hello">
+    <div>
+      <h1 class="lh-title">Hi, I'm Juanjo</h1>
+      <p class="lh-lead">I build agentic systems and write about the philosophy of human-AI collaboration.</p>
+      <p class="lh-lead">I'll set your team up to work with AI on your own knowledge.</p>
+      <p class="landing-actions">
+        <a class="landing-button" href="{{ '/consulting/' | relative_url }}">Work with me</a>
+        <a href="#footer-subscribe-email">Subscribe</a>
+      </p>
+    </div>
+    <img class="lh-photo" src="{{ '/assets/juanjo-fuchs-headshot.jpg' | relative_url }}" alt="Juanjo Fuchs, in glasses and a light grey jacket" width="360" height="360" fetchpriority="high">
+  </section>
+
+  <div class="lh-pair lh-work">
+    <section class="lh-posts" aria-labelledby="lh-posts">
+      <div class="lh-head"><h2 id="lh-posts">Recent posts</h2><a href="{{ '/blog/' | relative_url }}">All posts</a></div>
+      {%- for post in site.posts limit: 4 -%}
+        {%- comment -%} A post's cover moves when assets/clips/ holds an mp4 with the cover's file name. {%- endcomment -%}
+        {%- assign stem = post.image | split: '/' | last | split: '.' | first -%}
+        {%- assign clip_path = '/assets/clips/' | append: stem | append: '.mp4' -%}
+        {%- assign clip = site.static_files | where: 'path', clip_path | first -%}
+        {%- assign thumb_path = '/assets/thumbs/' | append: stem | append: '.webp' -%}
+        {%- assign thumb = site.static_files | where: 'path', thumb_path | first -%}
+        {%- assign cover = post.image -%}
+        {%- if thumb and forloop.first == false -%}{%- assign cover = thumb_path -%}{%- endif %}
+      <a class="{% if forloop.first %}lh-lead-card{% else %}lh-row{% endif %}" href="{{ post.url | relative_url }}">
+        {%- if clip %}
+        <video muted loop playsinline preload="none" tabindex="-1" aria-hidden="true" width="880" height="495" poster="{{ cover | relative_url }}" data-clip="{{ clip_path | relative_url }}"></video>
+        {%- elsif post.image %}
+        <img src="{{ cover | relative_url }}" alt="" width="880" height="495" loading="lazy">
+        {%- endif %}
+        <div>
+          <h3>{{ post.title | escape }}</h3>
+          <p>{% if forloop.first %}{{ post.description | strip_html }}{% else %}{{ post.date | date: "%b %-d, %Y" }}{% endif %}</p>
+        </div>
+      </a>
+      {%- endfor %}
+    </section>
+
+    <section aria-labelledby="lh-oss">
+      <div class="lh-head"><h2 id="lh-oss">Open source</h2><a href="{{ '/open-source/' | relative_url }}">All projects</a></div>
+      {%- for p in site.data.open_source limit: 3 %}
+      <a class="lh-lead-card" href="{{ p.url }}">
+        {%- if p.clip %}
+        <video muted loop playsinline preload="none" tabindex="-1" aria-hidden="true" width="880" height="495" poster="{{ p.image | relative_url }}" data-clip="{{ p.clip | relative_url }}"></video>
+        {%- else %}
+        <img src="{{ p.image | relative_url }}" alt="" width="880" height="495" loading="lazy">
+        {%- endif %}
+        <h3>{{ p.name }}</h3>
+        <p>{{ p.line }}</p>
+      </a>
+      {%- endfor %}
+    </section>
+  </div>
+
+  <div class="lh-pair lh-proof">
+    <section aria-labelledby="lh-talks">
+      <h2 id="lh-talks"><a href="{{ '/talks/' | relative_url }}">Talks</a></h2>
+      <p>Solo Unicorn Club, November 19<br>AI Tinkerers NYC, October 21<br>Startup Grind NYC, October 13</p>
+    </section>
+    <section aria-labelledby="lh-exp">
+      <h2 id="lh-exp">Experience</h2>
+      <p>19 years in software, more than nine of them leading engineering teams. I led 66 engineers across 11 product teams.</p>
+    </section>
+  </div>
+
+  <section class="lh-close" aria-labelledby="lh-close">
+    <div>
+      <h2 id="lh-close">Tell me what takes up your team's time</h2>
+      <p>We start with a free 30-minute call.</p>
+    </div>
+    <a class="landing-button" href="{{ '/consulting/' | relative_url }}">Work with me</a>
+  </section>
+
+</div>
+{% include clips.html %}

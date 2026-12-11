@@ -5,7 +5,7 @@ description: "I build compounding, harness-agnostic tooling for AI-native develo
 permalink: /about/
 ---
 
-I'm JJ. Peru ↔ New Jersey, 16 years building enterprise software, currently leading engineering teams.
+I'm Juanjo (JJ) Fuchs. Peru ↔ New Jersey, 19 years in software, currently leading engineering teams.
 
 The agent layer is commoditized. Claude, Codex, Cursor and Gemini are racing each other, and whichever one is ahead this month will not be ahead next month. My time goes into the layer *above*: tooling and institutional knowledge that compound across model swaps, the kind you don't have to rebuild when you switch harnesses.
 

@@ -1,0 +1,35 @@
+# Newest project first, by when its repo went public. All five are on
+# /open-source/, and the first three are on the home page.
+- name: Tokens Not Included
+  url: https://tokens-not-included.juanjofuchs.com/
+  repo: https://github.com/JuanjoFuchs/tokens-not-included
+  image: /assets/open-source/tokens-not-included.jpg
+  clip: /assets/clips/tokens-not-included.mp4
+  line: Watch your coding agents work as a colony.
+  public: "2026-12"
+- name: Command Bridge
+  url: https://command-bridge.juanjofuchs.com/
+  repo: https://github.com/JuanjoFuchs/command-bridge
+  image: /assets/open-source/command-bridge.jpg
+  clip: /assets/clips/command-bridge.mp4
+  line: Talk to your coding agents out loud.
+  public: "2026-09"
+- name: claudefana
+  url: https://github.com/JuanjoFuchs/claudefana
+  repo: https://github.com/JuanjoFuchs/claudefana
+  image: /assets/open-source/claudefana.jpg
+  line: Observability for Claude Code.
+  public: "2026-03"
+- name: ccburn
+  url: https://github.com/JuanjoFuchs/ccburn
+  repo: https://github.com/JuanjoFuchs/ccburn
+  image: /assets/open-source/ccburn.jpg
+  line: See how fast you're spending your tokens.
+  public: "2026-01"
+- name: hwinfo-tui
+  url: https://github.com/JuanjoFuchs/hwinfo-tui
+  repo: https://github.com/JuanjoFuchs/hwinfo-tui
+  image: /assets/open-source/hwinfo-tui.jpg
+  clip: /assets/clips/hwinfo-tui.mp4
+  line: Sensor charts in the terminal.
+  public: "2025-08"

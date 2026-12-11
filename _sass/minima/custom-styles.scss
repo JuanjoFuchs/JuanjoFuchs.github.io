@@ -449,6 +449,412 @@ $aside-breakpoint: 1080px !default;
   }
 }
 
+// Home (/), Work with me (/consulting/) and Open source (/open-source/)
+// ------------------------------------------
+// Same skin variables as the rest of the site, so it follows skin: auto, and the
+// link blue is the only accent.
+
+// Pages cap .post-content at the left; a landing page centers it.
+.post-content:has(> .landing) {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.landing {
+  max-width: $post-measure;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+// The home page is wider than the 1028px prose wrapper, so on this page the
+// header and footer widen with it and the edges still line up.
+.landing-home {
+  h2 {
+    font-size: 1.5rem;
+    font-weight: 500;
+    margin: 0;
+  }
+
+  h3 {
+    font-size: 1.1875rem;
+    line-height: 1.22;
+    font-weight: 500;
+    margin: 0;
+    color: $heading-color;
+  }
+
+  p {
+    margin: 0;
+  }
+}
+
+@media screen and (min-width: 1240px) {
+  body:has(.landing-home) .wrapper {
+    max-width: 1260px;
+  }
+}
+
+.lh-hello {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 360px;
+  gap: 3.5rem;
+  align-items: center;
+  margin: 0.5rem 0 2.5rem;
+
+  @media screen and (max-width: 800px) {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.5rem;
+  }
+}
+
+.lh-photo {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+
+  @media screen and (max-width: 800px) {
+    order: -1;
+    width: 160px;
+  }
+}
+
+.lh-title {
+  font-size: 3.5rem;
+  font-weight: 500;
+  letter-spacing: 0;
+  line-height: 1.08;
+  margin: 0;
+
+  @media screen and (max-width: 800px) {
+    font-size: 2.5rem;
+  }
+}
+
+.landing-home .lh-lead {
+  font-size: 1.25rem;
+  line-height: 1.4;
+  margin-top: 0.75rem;
+}
+
+.landing-home .landing-actions {
+  margin-top: 1.4rem;
+}
+
+.lh-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2.75rem;
+
+  @media screen and (max-width: 800px) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media screen and (min-width: 801px) {
+  .lh-work {
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+  }
+
+  .lh-posts .lh-row {
+    grid-template-columns: 200px minmax(0, 1fr);
+    gap: 1.25rem;
+    margin-bottom: 1rem;
+  }
+}
+
+.lh-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 0.9rem;
+}
+
+.lh-lead-card,
+.lh-row {
+  display: block;
+  color: $brand-color;
+  text-decoration: none;
+
+  &:visited {
+    color: $brand-color;
+  }
+
+  &:hover {
+    text-decoration: none;
+
+    h3 {
+      color: $link-base-color;
+    }
+  }
+
+  img,
+  video {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    aspect-ratio: 16 / 9;
+  }
+}
+
+.lh-lead-card {
+  margin-bottom: 1rem;
+
+  img,
+  video {
+    border-radius: 8px;
+    margin-bottom: 0.6rem;
+  }
+
+  h3 {
+    font-size: 1.375rem;
+  }
+}
+
+.lh-row {
+  display: grid;
+  grid-template-columns: 120px minmax(0, 1fr);
+  gap: 1rem;
+  align-items: center;
+  margin-bottom: 0.75rem;
+
+  img,
+  video {
+    border-radius: 6px;
+  }
+}
+
+.lh-proof {
+  border-top: 1px solid $border-color-01;
+  margin-top: 1rem;
+  padding: 1.5rem 0;
+}
+
+.lh-close {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  background-color: $code-background-color;
+  border: 1px solid $border-color-01;
+  border-radius: 10px;
+  padding: 1.5rem 1.75rem;
+}
+
+// /consulting/
+.consulting > section + section {
+  margin-top: 2.75rem;
+}
+
+.cs-hero {
+  max-width: 54rem;
+  margin-top: 1rem;
+
+  .lh-title {
+    font-size: 3rem;
+
+    @media screen and (max-width: 800px) {
+      font-size: 2.125rem;
+    }
+  }
+
+  .lh-lead {
+    max-width: 46rem;
+  }
+}
+
+.cs-experience {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.25rem 2rem;
+  border-top: 1px solid $border-color-01;
+  border-bottom: 1px solid $border-color-01;
+  padding: 1.25rem 0;
+
+  p {
+    color: $brand-color;
+  }
+
+  strong {
+    display: block;
+    font-size: 1.375rem;
+    font-weight: 600;
+    color: $heading-color;
+  }
+}
+
+.cs-packages {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin-top: 1rem;
+
+  @media screen and (max-width: 800px) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.cs-package {
+  background-color: $code-background-color;
+  border: 1px solid $border-color-01;
+  border-radius: 10px;
+  padding: 1.5rem;
+
+  h3 {
+    font-size: 1.375rem;
+    margin-bottom: 0.5rem;
+  }
+}
+
+.cs-proof p {
+  margin-top: 0.4rem;
+}
+
+// /open-source/
+.post-content:has(> .oss-cards) {
+  max-width: none;
+}
+
+.oss-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 2rem 1.75rem;
+}
+
+.post-content:has(> .talks) {
+  max-width: none;
+}
+
+.talk {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  gap: 2rem;
+  align-items: center;
+
+  @media screen and (max-width: 800px) {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1rem;
+  }
+
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    border-radius: 8px;
+  }
+
+  h2 {
+    font-size: 1.5rem;
+    margin: 0 0 0.4rem;
+  }
+
+  p {
+    margin: 0 0 0.6rem;
+  }
+}
+
+.talk + .talk {
+  margin-top: 2.5rem;
+}
+
+.talk-credit {
+  font-size: 0.875rem;
+  color: $brand-color;
+}
+
+.oss-name {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.oss-github,
+.oss-github:visited {
+  display: flex;
+  padding: 0.4rem;
+  color: $brand-color;
+
+  &:hover {
+    color: $link-base-color;
+  }
+}
+
+.oss-card {
+  img,
+  video {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 0.6rem;
+  }
+
+  h2 {
+    font-size: 1.375rem;
+    margin: 0 0 0.2rem;
+  }
+
+  p {
+    margin: 0;
+  }
+}
+
+.landing-line {
+  font-size: 1.125rem;
+  color: $brand-color;
+}
+
+.landing-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+}
+
+.landing-button,
+.landing-button:visited {
+  display: inline-block;
+  background-color: $link-base-color;
+  color: $background-color;
+  padding: 0.55rem 1.1rem;
+  border-radius: 8px;
+  font-weight: 500;
+  text-decoration: none;
+
+  &:hover {
+    color: $background-color;
+    text-decoration: none;
+    filter: brightness(1.1);
+  }
+}
+
+.landing-section {
+  margin-top: 2rem;
+}
+
+.landing-note {
+  color: $brand-color;
+  font-style: italic;
+}
+
+.landing-big {
+  font-size: 1.5rem;
+  font-weight: 500;
+  line-height: 1.25;
+  color: $heading-color;
+}
+
+// On /consulting/ the sections sit inside .post-content, whose h2 rule (2rem) would
+// otherwise blow the small section labels up to headline size.
+.landing h2.post-list-heading {
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+}
+
 // Screen-reader-only, for the subscribe field's label.
 .visually-hidden {
   position: absolute;
