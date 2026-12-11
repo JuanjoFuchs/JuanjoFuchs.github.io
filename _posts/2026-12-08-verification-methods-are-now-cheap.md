@@ -315,6 +315,8 @@ MEDIA: /assets/2026-12-08-verification-methods-proof.mp4
 ALT: A proof step fails; checking and booking seat 12 in one step fixes the race, and the proof bar turns green.
 
 #### LinkedIn Post
+PUBLISHED: 2026-12-11T17:01:56.148Z
+
 A formal proof is a step-by-step logical argument that a rule holds in every possible situation, the same way a math proof shows that two even numbers always add up to an even number without checking every pair. An AI writes the proof, and a proof assistant like Lean or Rocq checks every step and refuses any that doesn't follow, so I only have to trust the checker, not the AI.
 
 In my concert ticket example, the proof gets stuck on booking: Ana and Ben can both check that seat 12 is free before either buys it. Once checking and buying happen as one step, the proof goes through.
@@ -327,6 +329,8 @@ https://juanjofuchs.com/blog/verification-methods
 #FormalVerification #AIAgents #SoftwareTesting
 
 #### X/Twitter Thread
+PUBLISHED: 2026-12-11T17:01:59.808Z
+
 Tweet 1:
 A formal proof shows a rule holds in every situation, like proving two even numbers always add up to an even number without checking every pair. An AI writes it, and a checker like Lean verifies every step.
 
