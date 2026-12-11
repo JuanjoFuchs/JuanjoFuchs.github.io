@@ -21,13 +21,13 @@
   line: Observability for Claude Code.
   public: "2026-03"
 - name: ccburn
-  url: https://github.com/JuanjoFuchs/ccburn
+  url: https://ccburn.juanjofuchs.com/
   repo: https://github.com/JuanjoFuchs/ccburn
   image: /assets/open-source/ccburn.jpg
   line: See how fast you're spending your tokens.
   public: "2026-01"
 - name: hwinfo-tui
-  url: https://github.com/JuanjoFuchs/hwinfo-tui
+  url: https://hwinfo-tui.juanjofuchs.com/
   repo: https://github.com/JuanjoFuchs/hwinfo-tui
   image: /assets/open-source/hwinfo-tui.jpg
   clip: /assets/clips/hwinfo-tui.mp4
