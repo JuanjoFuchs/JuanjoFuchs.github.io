@@ -116,6 +116,7 @@ If you keep notes your agents follow, you can try this today. Pick two rules you
 10. Juan José Fuchs, [*Verification Methods Are Now Cheap*](https://juanjofuchs.com/blog/verification-methods), December 8, 2026.
 
 {% comment %}
+KIT_SENT: 2026-12-15T17:02:04Z
 ## Social Campaign
 CAMPAIGN: tla-lean-second-brain_20261215
 TIMEZONE: America/New_York
@@ -140,6 +141,8 @@ https://juanjofuchs.com/blog/tla-lean-second-brain
 #AIAgents #SecondBrain #FormalVerification
 
 #### X/Twitter Thread
+PUBLISHED: 2026-12-15T17:02:03.344Z
+
 Tweet 1:
 My second brain holds my rules, guides, decisions, and previous experiences, but there's nothing that checks whether those memories contradict each other or if any is outdated or just plain wrong.
 
