@@ -1,7 +1,7 @@
 ---
 layout: base
 title: Work with me
-description: "I'll set your team up to work with AI on your own knowledge."
+description: "A second brain for you and your team, that works with any agent. I help you build it and maintain it, so you're not tied to one AI subscription."
 permalink: /consulting/
 redirect_from:
   - /work
@@ -10,8 +10,8 @@ redirect_from:
 <div class="landing-home consulting">
 
 <section class="cs-hero">
-  <h1 class="lh-title">I'll set your team up to work with AI on your own knowledge</h1>
-  <p class="lh-lead">Your records and documents hold what your business knows. I'll help you set up AI that can learn from them. You own your data, and you're not tied to a single AI provider.</p>
+  <h1 class="lh-title">A second brain for you and your team, that works with any agent</h1>
+  <p class="lh-lead">I help you build it and maintain it, so you're not tied to one AI subscription.</p>
   <p class="landing-actions"><a class="landing-button" href="#contact">Start with a free call</a></p>
 </section>
 
