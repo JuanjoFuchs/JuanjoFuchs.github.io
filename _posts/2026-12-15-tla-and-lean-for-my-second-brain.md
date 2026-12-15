@@ -125,12 +125,12 @@ DATE: 2026-12-15
 TIME: 12:00
 MEDIA: /assets/2026-12-15-tla-lean-social.jpg
 ALT: A person stands in a pink and blue labyrinth reading a small map, under the title TLA+ and Lean for My Second Brain.
-POSTED BY HAND: an agent posts this day at noon through the logged-in browser, tagging Steve Yegge. The headings below are renamed so the automated run skips it.
+POSTED BY HAND: LinkedIn is posted at noon through the logged-in browser (scripts/blog_hand_post.py), so @[Name] becomes a real tag; its heading is renamed so the automated run skips it. X stays automated: an @handle in a tweet is a real tag.
 
 #### LinkedIn Post (by hand)
 My second brain (my folder-based memory system) holds my rules, guides, decisions, and previous experiences, but there's nothing that checks whether those memories contradict each other or if any is outdated or just plain wrong.
 
-I was recently watching a couple of Steve Yegge's talks and his remarks on how agents write everything down made me chuckle because they are so true: "Everything that you say becomes the word of law and they write it down somewhere."
+I was recently watching a couple of @[Steve Yegge]'s talks and his remarks on how agents write everything down made me chuckle because they are so true: "Everything that you say becomes the word of law and they write it down somewhere."
 
 Mine do the exact same. What I say gets written down as rules, I keep operating procedures for my agents and I keep guides for how to interact with my projects and my environment. And my agents like to quote me on every decision or remark I make. So I tried Lean and TLA+ on my own second brain.
 
@@ -139,12 +139,12 @@ https://juanjofuchs.com/blog/tla-lean-second-brain
 
 #AIAgents #SecondBrain #FormalVerification
 
-#### X/Twitter Thread (by hand)
+#### X/Twitter Thread
 Tweet 1:
 My second brain holds my rules, guides, decisions, and previous experiences, but there's nothing that checks whether those memories contradict each other or if any is outdated or just plain wrong.
 
 Tweet 2:
-My agents write down everything I say as rules, operating procedures and guides. And they like to quote me on every decision or remark I make.
+My agents write down everything I say as rules, operating procedures and guides. And they like to quote me on every decision or remark I make. (h/t @Steve_Yegge)
 
 Tweet 3:
 So I tried two verification methods, Lean and TLA+, on the rules in my own second brain. https://juanjofuchs.com/blog/tla-lean-second-brain
@@ -154,12 +154,12 @@ DATE: 2026-12-16
 TIME: 12:00
 MEDIA: /assets/2026-12-15-tla-lean-social-wed-heresies.jpg
 ALT: Steve Yegge on heresies: one reference in some docs that an agent picks up and goes, "Oh, that makes sense."
-POSTED BY HAND: an agent posts this day at noon through the logged-in browser, tagging Steve Yegge and Gergely Orosz. The headings below are renamed so the automated run skips it.
+POSTED BY HAND: LinkedIn is posted at noon through the logged-in browser (scripts/blog_hand_post.py), so @[Name] becomes a real tag; its heading is renamed so the automated run skips it. X stays automated: an @handle in a tweet is a real tag.
 
 #### LinkedIn Post (by hand)
 My agents write every ruling I make into my second brain.
 
-Steve Yegge also used "heresies" in agent systems while talking to Gergely Orosz on The Pragmatic Engineer: an idea can take root among the agents that's incorrect or no longer true, and your agent writes it down somewhere and reads it back and replicates it to multiple places.
+@[Steve Yegge] also used "heresies" in agent systems while talking to @[Gergely Orosz] on The Pragmatic Engineer: an idea can take root among the agents that's incorrect or no longer true, and your agent writes it down somewhere and reads it back and replicates it to multiple places.
 
 In his words: "you try to get them all out, but there'll be one reference to it in some docs somewhere that an agent picks up on and goes, 'Oh, that makes sense.'"
 
@@ -170,12 +170,12 @@ https://juanjofuchs.com/blog/tla-lean-second-brain
 
 #AIAgents #SecondBrain #AgenticCoding
 
-#### X/Twitter Thread (by hand)
+#### X/Twitter Thread
 Tweet 1:
-Steve Yegge calls them heresies: an idea that takes root among your agents that's incorrect or no longer true. The agent writes it down, reads it back, and replicates it to multiple places.
+@Steve_Yegge calls them heresies: an idea that takes root among your agents that's incorrect or no longer true. The agent writes it down, reads it back, and replicates it to multiple places.
 
 Tweet 2:
-"There'll be one reference to it in some docs somewhere that an agent picks up on and goes, 'Oh, that makes sense.'" Steve Yegge, on The Pragmatic Engineer.
+"There'll be one reference to it in some docs somewhere that an agent picks up on and goes, 'Oh, that makes sense.'" @Steve_Yegge, on The Pragmatic Engineer with @GergelyOrosz.
 
 Tweet 3:
 And the agents keep repeating it and following it, and nothing checks it. https://juanjofuchs.com/blog/tla-lean-second-brain
