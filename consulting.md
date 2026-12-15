@@ -17,7 +17,7 @@ redirect_from:
 
 <section class="cs-experience" aria-label="My experience">
   <p><strong>19 years</strong> in software, more than nine of them leading engineering teams</p>
-  <p><strong>66 engineers</strong> led across 11 product teams</p>
+  <p><strong>60+ engineers</strong> led across 10+ products</p>
   <p><strong>Over 13 years</strong> in production, for some of the applications I built</p>
 </section>
 
