@@ -1,5 +1,7 @@
-# Newest project first, by when its repo went public. All five are on
-# /open-source/, and the first three are on the home page.
+# Newest project first, by when its repo went public, except that ccburn
+# sits ahead of claudefana so it is the third project on the home page
+# (his call, 2026-12-15). All five are on /open-source/, and the first
+# three are on the home page.
 - name: Tokens Not Included
   url: https://tokens-not-included.juanjofuchs.com/
   repo: https://github.com/JuanjoFuchs/tokens-not-included
@@ -14,18 +16,18 @@
   clip: /assets/clips/command-bridge.mp4
   line: Talk to your coding agents out loud.
   public: "2026-09"
-- name: claudefana
-  url: https://github.com/JuanjoFuchs/claudefana
-  repo: https://github.com/JuanjoFuchs/claudefana
-  image: /assets/open-source/claudefana.jpg
-  line: Observability for Claude Code.
-  public: "2026-03"
 - name: ccburn
   url: https://ccburn.juanjofuchs.com/
   repo: https://github.com/JuanjoFuchs/ccburn
   image: /assets/open-source/ccburn.jpg
   line: See how fast you're spending your tokens.
   public: "2026-01"
+- name: claudefana
+  url: https://github.com/JuanjoFuchs/claudefana
+  repo: https://github.com/JuanjoFuchs/claudefana
+  image: /assets/open-source/claudefana.jpg
+  line: Observability for Claude Code.
+  public: "2026-03"
 - name: hwinfo-tui
   url: https://hwinfo-tui.juanjofuchs.com/
   repo: https://github.com/JuanjoFuchs/hwinfo-tui
