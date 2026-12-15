@@ -19,7 +19,6 @@ redirect_from:
   <p><strong>19 years</strong> in software, more than nine of them leading engineering teams</p>
   <p><strong>66 engineers</strong> led across 11 product teams</p>
   <p><strong>Over 13 years</strong> in production, for some of the applications I built</p>
-  <p><strong>40% lower</strong> infrastructure costs after I moved a platform to AWS</p>
 </section>
 
 <section aria-labelledby="cs-packages">
