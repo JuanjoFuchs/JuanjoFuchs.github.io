@@ -174,6 +174,8 @@ https://juanjofuchs.com/blog/tla-lean-second-brain
 #AIAgents #SecondBrain #AgenticCoding
 
 #### X/Twitter Thread
+PUBLISHED: 2026-12-16T17:02:12.293Z
+
 Tweet 1:
 @Steve_Yegge calls them heresies: an idea that takes root among your agents that's incorrect or no longer true. The agent writes it down, reads it back, and replicates it to multiple places.
 
