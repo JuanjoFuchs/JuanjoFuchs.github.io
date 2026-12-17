@@ -192,6 +192,8 @@ MEDIA: /assets/2026-12-15-tla-lean-social-thu.jpg
 ALT: Lean code: two inbox rules, never commit and commit the raw note, and a theorem that no agent can follow both.
 
 #### LinkedIn Post
+PUBLISHED: 2026-12-17T17:01:53.247Z
+
 My inbox processing process is split across two different guides. One told my agents "it never commits or pushes". The other told them "untracked inbox captures get committed to git before processing… This commit is standing, never an ask."
 
 They were describing different scenarios, but sometimes an agent reading it can get confused or ask me every time which one is it, which defeats the autonomy. Nothing an agent does can follow both instructions.
@@ -206,6 +208,8 @@ https://juanjofuchs.com/blog/tla-lean-second-brain
 #Lean #FormalVerification #AIAgents
 
 #### X/Twitter Thread
+PUBLISHED: 2026-12-17T17:01:54.981Z
+
 Tweet 1:
 Two of my guides disagreed. One told my agents "it never commits or pushes". The other: commit every inbox capture before processing, "never an ask". Nothing an agent does can follow both.
 
