@@ -226,6 +226,8 @@ MEDIA: /assets/2026-12-15-tla-lean-social-fri-states.jpg
 ALT: Task states todo, doing, waiting, blocked and done; a red dashed arrow sends a task needing my OK to blocked.
 
 #### LinkedIn Post
+PUBLISHED: 2026-12-18T17:02:03.314Z
+
 My agents track every task I give them on a board, and my guides say how a task moves: to do, doing, waiting on me, blocked on someone else, done.
 
 I had a problem on that board: some tasks were marked "blocked" when all they needed was my OK. "Blocked" means waiting on someone else, so no agent ever brought them to me. Seven tasks sat like that.
@@ -240,6 +242,8 @@ https://juanjofuchs.com/blog/tla-lean-second-brain
 #TLAPlus #SecondBrain #AIAgents
 
 #### X/Twitter Thread
+PUBLISHED: 2026-12-18T17:02:06.738Z
+
 Tweet 1:
 Seven of my agents' tasks sat marked "blocked" when all they needed was my OK. "Blocked" means waiting on someone else, so no agent ever brought them to me.
 
