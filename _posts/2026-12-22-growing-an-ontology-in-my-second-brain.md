@@ -217,6 +217,7 @@ You can start with the notes you already have:
 6. Add the paragraph of guidance to your `AGENTS.md` or `CLAUDE.md`, with your own command in place of mine.
 
 {% comment %}
+KIT_SENT: 2026-12-22T19:14:36Z
 ## Social Campaign
 CAMPAIGN: typed-links_20261222
 TIMEZONE: America/New_York
@@ -240,6 +241,8 @@ https://juanjofuchs.com/blog/typed-links
 #AIAgents #SecondBrain #Ontology
 
 #### X/Twitter Thread
+PUBLISHED: 2026-12-22T19:14:35.383Z
+
 Tweet 1:
 I noticed my agents had a predilection for running grep on my second brain and even though I also had traditional RAG through QMD, my agents would not reach for it reliably or it would not always find the appropriate notes.
 
