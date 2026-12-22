@@ -140,25 +140,19 @@ sb graph rels --from "Command Bridge Guide"
 ```json
 {
   "from": "Command Bridge Guide",
-  ...
   "count": 9,
   "named": 3,
-  ...
   "links": [
     {
       "rel": "supersedes",
       "target": "📦 Voice Tunnel",
-      ...
       "read_hint": "skip",
       "target_frontmatter": {
         "tags": ["project", "area/open-source"],
         "status": "done"
       },
-      ...
-      "context": "**Command Bridge is the voice tool now.** It [supersedes:: [[📦 Voice Tunnel|voice-tunnel]]]: one local page…",
-      ...
-    },
-    ...
+      "context": "**Command Bridge is the voice tool now.** It [supersedes:: [[📦 Voice Tunnel|voice-tunnel]]]: one local page…"
+    }
   ]
 }
 ```
@@ -180,23 +174,19 @@ sb links "Writing Style Guide"
 ```json
 {
   "note": "Writing Style Guide",
-  ...
   "incoming": [
-    ...
     {
       "source": "Blog Writing Guide",
       "line": 35,
       "heading": "Voice and Style",
       "snippet": "This guide [layers-on:: [[Writing Style Guide]]], which holds the writing rules."
     },
-    ...
     {
       "source": "Blog Writing Reference",
       "line": 74,
       "heading": "Voice and Style",
       "snippet": "This guide [layers-on:: [[Writing Style Guide]]]; see it for detailed writing guidelines, examples, and the pre-publish checklist."
-    },
-    ...
+    }
   ]
 }
 ```
