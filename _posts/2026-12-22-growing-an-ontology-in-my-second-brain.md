@@ -53,6 +53,8 @@ Before: Spun out of the "startup script" idea in [[obsidian second brain]]
 After:  It is [spun-off-from:: [[obsidian second brain]]]
 ```
 
+![The Second Brain CLI note links to Obsidian Second Brain, and the link's name is spun-off-from.](/assets/2026-12-22-typed-links-spun-off.png)
+
 My agents started with my guides and then went through my project notes. The guides gave us names for how one guide leans on another, like `layers-on`, `governed-by` and `hands-off-to`, and the projects gave us names for where they came from and what they need, like `spun-off-from`, `sparked-by` and `depends-on`. The most common one is `part-of`, and nobody had to write those links, because most of my project notes already had an `area` field at the top and my CLI reads it as `part-of`.
 
 A name should help an agent decide whether to load the linked note, scan it or skip it. That's why I don't want generic names, and if the sentence doesn't state the relationship, the link stays plain. The names live in one JSON file, 20 of them today, each with a meaning and its reverse, like `supersedes` and `superseded-by`. An agent can also ask what points at a note and why, so from my [Writing Style Guide](https://juanjofuchs.com/blog/writing-voice) it finds the four notes that build on it. So now an agent can see how two notes are related, and gets a hint about how much of the second one to read, before loading it into its context window.
@@ -133,6 +135,8 @@ This CLI, `sb`, is my own, so what I'm sharing is the contract, and you can hand
 sb graph rels --from "Command Bridge Guide"
 ```
 
+![Command Bridge Guide with its three named links: supersedes, governed-by and project-note.](/assets/2026-12-22-typed-links-links-out.png)
+
 ```json
 {
   "from": "Command Bridge Guide",
@@ -171,6 +175,8 @@ The second command goes the other way, it answers what points at a note and why.
 sb links "Writing Style Guide"
 ```
 
+![Four writing notes link to Writing Style Guide, each with a link named layers-on.](/assets/2026-12-22-typed-links-links-in.png)
+
 ```json
 {
   "note": "Writing Style Guide",
@@ -207,6 +213,8 @@ An agent needs to know the command exists and when to run it. This paragraph tel
 
 ## How to start your own
 
+![Every note in my vault as a dot, with the named links drawn in color over the faint plain ones.](/assets/2026-12-22-typed-links-whole-vault.png)
+
 You can start with the notes you already have:
 
 1. Pick a few notes that link to each other and read the sentences around their links.
@@ -228,21 +236,18 @@ TIME: 12:00
 MEDIA: /assets/2026-12-22-typed-links-social-v2.jpg
 ALT: Three guides in my Obsidian vault and the named links around them, each kind in its own color, over faint plain links.
 
-#### LinkedIn Post
+#### LinkedIn Post (by hand)
+PUBLISHED: 2026-12-22T14:12:40-05:00 https://www.linkedin.com/feed/update/urn:li:share:7541219169472667648/
 I have been using my second brain heavily with my fleet of agents for over a year now, and even though I loved the concept of Obsidian's wikilinks between notes, so that my agents could read related notes if necessary, it felt like the agents lacked guidance of when to follow said links and how both notes were related to each other without having the agent load the whole note into its context window.
 
 I noticed my agents had a predilection for running grep on my second brain and even though I also had traditional RAG through QMD, my agents would not reach for it reliably or it would not always find the appropriate notes. So, I created a CLI that allowed my AI agents to traverse the note graph and understand what notes were connected and read the notes' metadata before loading the full doc into their context window.
 
 But something was still missing, something that would name the relationships without an agent having to read the full text for that node, something that would allow an agent to understand how my notes are related together, and furthermore something that would allow an agent to understand backlinks, so what other nodes referenced this node and why. An ontology gives me that.
 
-Growing an Ontology in My Second Brain
-https://juanjofuchs.com/blog/typed-links
-
-#AIAgents #SecondBrain #Ontology
+Link in the comments.
 
 #### X/Twitter Thread
 PUBLISHED: 2026-12-22T19:14:35.383Z
-
 Tweet 1:
 I noticed my agents had a predilection for running grep on my second brain and even though I also had traditional RAG through QMD, my agents would not reach for it reliably or it would not always find the appropriate notes.
 
@@ -255,10 +260,10 @@ An ontology is an agreed list of what kinds of things exist in some world, and t
 ### Wednesday - The names came from my own sentences
 DATE: 2026-12-23
 TIME: 12:00
-MEDIA: /assets/2026-12-22-typed-links-social-v2.jpg
-ALT: Three guides in my Obsidian vault and the named links around them, each kind in its own color, over faint plain links.
+MEDIA: /assets/2026-12-22-typed-links-spun-off-card.jpg
+ALT: The Second Brain CLI note links to Obsidian Second Brain, and the link's name is spun-off-from.
 
-#### LinkedIn Post
+#### LinkedIn Post (by hand)
 An ontology is an agreed list of what kinds of things exist in some world, and the named ways they relate to each other. The names of the relationships came out of sentences my notes already had. The note for my second brain CLI already said which idea it came from, so my agents reworded the sentence and put the name on the link. It's still a normal Obsidian link, but now my CLI can read the relationship too:
 
 Before: Spun out of the "startup script" idea in [[obsidian second brain]]
@@ -268,10 +273,7 @@ My agents started with my guides and then went through my project notes. The gui
 
 A name should help an agent decide whether to load the linked note, scan it or skip it. That's why I don't want generic names, and if the sentence doesn't state the relationship, the link stays plain. The names live in one JSON file, 20 of them today, each with a meaning and its reverse, like supersedes and superseded-by.
 
-Growing an Ontology in My Second Brain
-https://juanjofuchs.com/blog/typed-links
-
-#AIAgents #SecondBrain #Obsidian
+Link in the comments.
 
 #### X/Twitter Thread
 Tweet 1:
@@ -286,10 +288,10 @@ A name should help an agent decide whether to load the linked note, scan it or s
 ### Thursday - What the CLI returns
 DATE: 2026-12-24
 TIME: 12:00
-MEDIA: /assets/2026-12-22-typed-links-social-v2.jpg
-ALT: Three guides in my Obsidian vault and the named links around them, each kind in its own color, over faint plain links.
+MEDIA: /assets/2026-12-22-typed-links-links-out-card.jpg
+ALT: Command Bridge Guide with its three named links: supersedes, governed-by and project-note.
 
-#### LinkedIn Post
+#### LinkedIn Post (by hand)
 So, I created a CLI that allowed my AI agents to traverse the note graph and understand what notes were connected and read the notes' metadata before loading the full doc into their context window. This CLI, sb, is my own, so what I'm sharing is the contract, and you can hand it to your own agent to build.
 
 The first command answers where a note leads, and it returns every link out of that note, named or plain:
@@ -302,10 +304,7 @@ The third one, sb graph rels --rel extended-by, asks for one relationship across
 
 So now an agent can see how two notes are related, and gets a hint about how much of the second one to read, before loading it into its context window.
 
-Growing an Ontology in My Second Brain
-https://juanjofuchs.com/blog/typed-links
-
-#AIAgents #SecondBrain #AgenticCoding
+Link in the comments.
 
 #### X/Twitter Thread
 Tweet 1:
@@ -322,10 +321,10 @@ The third one, sb graph rels --rel extended-by, asks for one relationship across
 ### Friday - Start with the notes you already have
 DATE: 2026-12-25
 TIME: 12:00
-MEDIA: /assets/2026-12-22-typed-links-social-v2.jpg
-ALT: Three guides in my Obsidian vault and the named links around them, each kind in its own color, over faint plain links.
+MEDIA: /assets/2026-12-22-typed-links-whole-vault-card.jpg
+ALT: Every note in my vault as a dot, with the named links drawn in color over the faint plain ones.
 
-#### LinkedIn Post
+#### LinkedIn Post (by hand)
 If you want to add an ontology to your second brain, you can start with the notes you already have.
 
 1. Pick a few notes that link to each other and read the sentences around their links.
@@ -335,10 +334,7 @@ If you want to add an ontology to your second brain, you can start with the note
 
 Each name means one thing and everybody uses it the same way, so you can ask what replaces butter and follow the links that say "replaces" to get the answer. If the links had no names, you'd know that butter and olive oil are connected, but you'd have to go read about both of them to find out why.
 
-Growing an Ontology in My Second Brain
-https://juanjofuchs.com/blog/typed-links
-
-#AIAgents #SecondBrain #KnowledgeGraphs
+Link in the comments.
 
 #### X/Twitter Thread
 Tweet 1:
