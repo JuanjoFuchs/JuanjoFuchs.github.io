@@ -266,6 +266,8 @@ A name should help an agent decide whether to load the linked note, scan it or s
 Link in the comments.
 
 #### X/Twitter Thread
+PUBLISHED: 2026-12-23T17:01:52.357Z
+
 Tweet 1:
 The names of the relationships came out of sentences my notes already had. The note for my second brain CLI already said which idea it came from, so my agents reworded the sentence and put the name on the link.
 
