@@ -299,6 +299,8 @@ So now an agent can see how two notes are related, and gets a hint about how muc
 Link in the comments.
 
 #### X/Twitter Thread
+PUBLISHED: 2026-12-24T17:05:03.685Z
+
 Tweet 1:
 This CLI, sb, is my own, so what I'm sharing is the contract, and you can hand it to your own agent to build. The first command answers where a note leads, and it returns every link out of that note, named or plain:
 sb graph rels --from "Command Bridge Guide"
