@@ -331,6 +331,8 @@ Each name means one thing and everybody uses it the same way, so you can ask wha
 Link in the comments.
 
 #### X/Twitter Thread
+PUBLISHED: 2026-12-25T17:05:10.870Z
+
 Tweet 1:
 If you want to add an ontology to your second brain, you can start with the notes you already have. Pick a few notes that link to each other and read the sentences around their links.
 
