@@ -114,6 +114,8 @@ MEDIA: /assets/2026-12-29-kindle-remote-card-tue.jpg
 ALT: An old Kindle Touch showing on and off buttons for lights and temperature and fan buttons for thermostats.
 
 #### LinkedIn Post
+PUBLISHED: 2026-12-29T19:05:32.239Z
+
 My old Kindle was sitting in a drawer, not being used, not even charged for many years. Now it's a remote control for my home, I walk up to it and change the temperature or turn the lights on and off with a tap.
 
 I have smart thermostats and smart lights, but to change the temperature I needed to go get my cell phone, which I don't always keep on me and isn't always in the same place. I wanted a remote control that was somewhere central, always in the same place and easy to find, and ideally controlled by my kids as well. My Kindle is from 2011 and it has a touch screen, so my AI agents turned it into that remote.
@@ -128,6 +130,8 @@ https://juanjofuchs.com/blog/old-kindle
 #Kindle #SmartHome #EInk #DIY
 
 #### X/Twitter Thread
+PUBLISHED: 2026-12-29T19:05:34.092Z
+
 Tweet 1:
 My old Kindle was sitting in a drawer, not being used, not even charged for many years. Now it's a remote control for my home, I walk up to it and change the temperature or turn the lights on and off with a tap.
 
