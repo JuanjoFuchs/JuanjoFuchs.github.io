@@ -101,8 +101,6 @@ After using it for a while, I've realized that I want to be able to do several t
 I'd also like to make the screen more honest. Right now, when I press the home button, it takes like 15 seconds to redraw, while it goes back to the server and gathers all the statuses. I'd like it to show that it's loading while that happens.
 
 {% comment %}
-NOTE: the newsletter is ON HOLD and has NOT been sent. The KIT_SENT line below is only the hold. Remove both lines when it is approved.
-KIT_SENT: 2026-12-29T00:00:00Z
 ## Social Campaign
 CAMPAIGN: kindle-remote_20261229
 TIMEZONE: America/New_York
@@ -115,7 +113,6 @@ ALT: An old Kindle Touch showing on and off buttons for lights and temperature a
 
 #### LinkedIn Post
 PUBLISHED: 2026-12-29T19:05:32.239Z
-
 My old Kindle was sitting in a drawer, not being used, not even charged for many years. Now it's a remote control for my home, I walk up to it and change the temperature or turn the lights on and off with a tap.
 
 I have smart thermostats and smart lights, but to change the temperature I needed to go get my cell phone, which I don't always keep on me and isn't always in the same place. I wanted a remote control that was somewhere central, always in the same place and easy to find, and ideally controlled by my kids as well. My Kindle is from 2011 and it has a touch screen, so my AI agents turned it into that remote.
@@ -131,7 +128,6 @@ https://juanjofuchs.com/blog/old-kindle
 
 #### X/Twitter Thread
 PUBLISHED: 2026-12-29T19:05:34.092Z
-
 Tweet 1:
 My old Kindle was sitting in a drawer, not being used, not even charged for many years. Now it's a remote control for my home, I walk up to it and change the temperature or turn the lights on and off with a tap.
 
@@ -141,5 +137,124 @@ To change the temperature at home I needed to go get my cell phone, which isn't 
 Tweet 3:
 If you have an old Kindle with a touch screen and smart lights or a smart thermostat, you can turn it into a remote control. These are the instructions to hand to your own AI agent. https://juanjofuchs.com/blog/old-kindle
 
+### Wednesday - I didn't give them the goal
+DATE: 2026-12-30
+TIME: 12:00
+MEDIA: /assets/2026-12-29-kindle-remote-tap.png
+ALT: A tap on the Kindle goes to the home server, which changes a light or thermostat and sends back a new picture.
+
+#### LinkedIn Post
+I asked my AI agents to help me hack an old Kindle I had in a drawer, and I didn't tell them what I wanted it for. I even asked about writing our own system software for it, so they researched that, and I didn't need it.
+
+I wanted to change the temperature at home without having to go find my phone. So I gave them the goal: a touch screen that's always visible, where one touch changes something at home. It turns a light on or off, or sets a thermostat to a temperature that's already defined, and that's it. I left out dimming, colors and one tap doing several things.
+
+Now that old Kindle is a remote control for my home, I walk up to it and change the temperature or turn the lights on and off with a tap.
+
+Before your agent starts researching, tell it what you want it for and what you don't need.
+
+I Hacked My Old Kindle
+https://juanjofuchs.com/blog/old-kindle
+
+#Kindle #SmartHome #HomeAssistant #AIAgents
+
+#### X/Twitter Thread
+Tweet 1:
+I asked my AI agents to help me hack an old Kindle, and I didn't tell them I wanted a remote control for my home. I even asked about writing our own system software for it, so they researched that, and I didn't need it.
+
+Tweet 2:
+What I wanted from my old Kindle was a touch screen that's always visible, where one touch turns a light on or off or sets the thermostat. I left out dimming, colors and one tap doing several things.
+
+Tweet 3:
+My AI agents turned my old Kindle into a remote control for my home, once I gave them the goal. Before your agent starts researching, tell it what you want and what you don't need. https://juanjofuchs.com/blog/old-kindle
+
+### Thursday - From my sketch to the fan buttons
+DATE: 2026-12-31
+TIME: 12:00
+MEDIA: /assets/2026-12-29-kindle-remote-card-thu.jpg
+ALT: Close-up of the Kindle's thermostat boxes, with temperature buttons, a Heat and Cool switch and fan buttons.
+
+#### LinkedIn Post
+I turned my old Kindle into a touch remote for the thermostats at home, and when I want to change its buttons, I draw them or just ask my AI agents.
+
+I sketched the first thermostat buttons myself. I drew them with the pen on the canvas of Command Bridge, the tool I built to talk to my agents by voice, and they read the drawing and built the buttons from it.
+
+My sketch had plus and minus numbers on the buttons, like plus 2 and minus 2. With those I'd have to do the math on each tap, so I asked for the buttons to display the target temperature. Now each button says the temperature it sets.
+
+Then came a very warm Christmas Eve. The windows were open and I wasn't going to run the heat or the AC like that, so I ran the fans, and the Kindle didn't have fan buttons yet. I asked for them at 2:27 PM, and by 3:50 PM they were on the screen.
+
+That time includes four rounds of my feedback on the fan buttons. Pretty cool for a Kindle that was in a drawer.
+
+I Hacked My Old Kindle
+https://juanjofuchs.com/blog/old-kindle
+
+#Kindle #SmartHome #UX #AIAgents
+
+#### X/Twitter Thread
+Tweet 1:
+I turned my old Kindle into a remote for the thermostats at home. I drew the buttons with a pen on the canvas I share with my AI agents, and they read the drawing and built the buttons from it.
+
+Tweet 2:
+I sketched the thermostat buttons for my Kindle remote with plus and minus numbers on them. With those I'd have to do the math on each tap, so I asked for the buttons to display the target temperature.
+
+Tweet 3:
+On a very warm Christmas Eve I ran the fans at home, and the Kindle I use as a remote didn't have fan buttons yet. I asked my AI agents for them at 2:27 PM, and by 3:50 PM they were on the screen. https://juanjofuchs.com/blog/old-kindle
+
+### Friday - A screen that tells me the truth
+DATE: 2027-01-01
+TIME: 12:00
+MEDIA: /assets/2026-12-29-kindle-remote-card-fri.jpg
+ALT: The Kindle asleep, with a band that says press home to wake and a dashed box marking a light as offline.
+
+#### LinkedIn Post
+I turned my old Kindle into a remote control for the lights and thermostats at home, so I don't have to go find my phone. When it's asleep the buttons are still on the screen, so it would look ready when it isn't.
+
+It runs on battery, and with the screen awake and Wi-Fi on it lost about 3% an hour. So I chose to have it go to sleep after two minutes, that makes the battery live longer. And I asked for a message on top that says since when it's been asleep and tells you to press the home button. That wakes it up, and then you can tap.
+
+It also has to show when it can't reach a light, like when somebody turns a smart light off at the wall switch. It was showing a gray question mark for that, which didn't tell me what was wrong, so now the light says OFFLINE in a dashed box.
+
+I'd like to make the screen more honest. Right now, when I press the home button, it takes like 15 seconds to redraw, while it goes back to my server at home and gathers all the statuses. Next I want it to show that it's loading while that happens.
+
+I Hacked My Old Kindle
+https://juanjofuchs.com/blog/old-kindle
+
+#Kindle #SmartHome #EInk #AIAgents
+
+#### X/Twitter Thread
+Tweet 1:
+I use an old Kindle as a remote control for my home, and it sleeps after two minutes to save battery. The picture stays on the screen, so I asked for a message on top that says it's asleep and to press home to wake it up.
+
+Tweet 2:
+When the old Kindle I use as a remote couldn't reach a light, it was showing a gray question mark, which didn't tell me what was wrong. So I asked for an offline state and now the light says OFFLINE in a dashed box.
+
+Tweet 3:
+When I press the home button on the old Kindle I use as a remote, it takes like 15 seconds to redraw, while it goes back to my server and gathers all the statuses. Next I want it to show that it's loading while that happens. https://juanjofuchs.com/blog/old-kindle
+
 ---
+
+## Newsletter
+SUBJECT: I found a job for the Kindle in my drawer
+PREVIEW: It changes the temperature and turns the lights on and off, and I don't have to go find my phone.
+MEDIA: /assets/2026-12-29-kindle-remote-hero.jpg
+ALT: An old Kindle Touch showing on and off buttons for lights and temperature and fan buttons for thermostats.
+
+My old Kindle was sitting in a drawer, not being used, not even charged for many years. Now it's a remote control for my home, I walk up to it and change the temperature or turn the lights on and off with a tap.
+
+I wanted this for the thermostats, more than for the lights. To change the temperature I needed to go get my cell phone, which I don't always keep on me and isn't always in the same place. I wanted a remote control that was somewhere central, always in the same place and easy to find. I have smart thermostats and smart lights, and if you do too, you can control them with this.
+
+My first mistake was that I just wanted to hack the Kindle, and I didn't give my AI agents the goal. I even asked about writing our own system software for the Kindle, so they researched that, and I didn't need it. Then I told them what I wanted it for: a touch screen that's always visible, where one touch changes something at home.
+
+A server at home draws the screen as one picture, and the Kindle shows it and sends back each tap. My agents had tested the buttons by sending simulated taps to the server and those worked, then I used my finger on the Kindle and it missed every button. The touch screen reports positions from 0 to 4095, and the panel was reading them as pixels.
+
+The buttons took the most rounds. I sketched the thermostat ones myself, with plus and minus numbers on them. With those I'd have to do the math on each tap, so I asked for the buttons to display the target temperature.
+
+Then came a very warm Christmas Eve. The windows were open and I wasn't going to run the heat or the AC like that, so I ran the fans. The Kindle didn't have fan buttons yet. I asked for them at 2:27 PM, and by 3:50 PM they were on the screen, and that time includes four rounds of feedback.
+
+My AI agents wrote the code, and code now costs basically zero, so I'm not sharing it. I'm sharing the instructions, so you can hand them to your own agent, and the places where we struggled and my agents needed my feedback, so you can learn from our mistakes.
+
+Read the full post: https://juanjofuchs.com/blog/old-kindle
+
+---
+
+INSTRUCTIONS:
+Post each campaign slot at 12:00 America/New_York on its listed date.
 {% endcomment %}
