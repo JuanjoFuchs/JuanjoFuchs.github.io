@@ -101,6 +101,7 @@ After using it for a while, I've realized that I want to be able to do several t
 I'd also like to make the screen more honest. Right now, when I press the home button, it takes like 15 seconds to redraw, while it goes back to the server and gathers all the statuses. I'd like it to show that it's loading while that happens.
 
 {% comment %}
+KIT_SENT: 2026-12-29T19:10:56Z
 ## Social Campaign
 CAMPAIGN: kindle-remote_20261229
 TIMEZONE: America/New_York
