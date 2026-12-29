@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 
-import { extractSocialCampaignContent, replaceBlogUrls } from './extract-social-content.js';
+import { extractSocialCampaignContent, findLayoutLine, replaceBlogUrls } from './extract-social-content.js';
 import { postTwitterThread } from './post-to-x.js';
 import { postToLinkedIn } from './post-to-linkedin.js';
 import { markCampaignEntryAsPublished } from './mark-post-published.js';
@@ -107,6 +107,11 @@ function getPostFiles(postsDir) {
     .map(file => path.join(postsDir, file));
 }
 
+function printExactText(label, text) {
+  console.log(`  ${label}:`);
+  console.log(text.split('\n').map(line => `    | ${line}`).join('\n'));
+}
+
 async function postLinkedInEntry(entry, blogUrl, credentials, filePath, dryRun) {
   if (entry.publishedStatus.linkedin) {
     console.log('  LinkedIn: already published, skipping');
@@ -123,6 +128,15 @@ async function postLinkedInEntry(entry, blogUrl, credentials, filePath, dryRun) 
 
   if (dryRun) {
     console.log(`  LinkedIn: dry run (${content.length} chars)`);
+    printExactText('LinkedIn text', content);
+  }
+
+  const layoutLine = findLayoutLine(content);
+  if (layoutLine !== null) {
+    return { success: false, error: `not posted, the text has a layout line: "${layoutLine}"` };
+  }
+
+  if (dryRun) {
     return { success: true, dryRun: true };
   }
 
@@ -154,6 +168,16 @@ async function postTwitterEntry(entry, blogUrl, credentials, filePath, dryRun) {
 
   if (dryRun) {
     console.log(`  X/Twitter: dry run (${tweets.length} tweet${tweets.length === 1 ? '' : 's'})`);
+    tweets.forEach((tweet, i) => printExactText(`Tweet ${i + 1}`, tweet));
+  }
+
+  // Check the whole thread first, so a bad last tweet can't leave half a thread posted.
+  const layoutLine = tweets.map(findLayoutLine).find(line => line !== null);
+  if (layoutLine !== undefined) {
+    return { success: false, error: `not posted, a tweet has a layout line: "${layoutLine}"` };
+  }
+
+  if (dryRun) {
     return { success: true, dryRun: true };
   }
 

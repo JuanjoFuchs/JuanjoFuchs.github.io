@@ -211,7 +211,22 @@ function extractMediaFields(sectionContent) {
   // Remove NOTE: lines used as private publishing instructions.
   contentWithoutMedia = contentWithoutMedia.replace(/^NOTE:[^\S\r\n]*.*$/gm, '').trim();
 
+  // A divider that closes the section is layout, not text to post.
+  contentWithoutMedia = contentWithoutMedia.replace(/(?:(?:^|\r?\n)[^\S\r\n]*-{3,}[^\S\r\n]*)+$/, '').trim();
+
   return { media, alt, contentWithoutMedia };
+}
+
+/**
+ * Find a line that belongs to the post file, not to the text: a divider, a heading,
+ * a field such as "MEDIA:", or a Liquid tag. The poster refuses text that has one.
+ * On 2026-12-29 a tweet went out ending in "---".
+ * @param {string} text - Text about to be posted (LinkedIn escapes are ignored)
+ * @returns {string|null} - The offending line, or null when the text is clean
+ */
+export function findLayoutLine(text) {
+  const layout = /^\s*(?:-{3,}\s*$|#{1,6}\s|Tweet\s+\d+[^\n]*:\s*$|\{%|(?:CAMPAIGN|DATE|TIME|TIMEZONE|MEDIA|ALT|PUBLISHED|KIT_SENT|NOTE|INSTRUCTIONS|SUBJECT|PREVIEW):)/;
+  return text.replace(/\\/g, '').split(/\r?\n/).find(line => layout.test(line)) ?? null;
 }
 
 /**
