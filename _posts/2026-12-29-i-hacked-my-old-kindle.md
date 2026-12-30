@@ -145,6 +145,8 @@ MEDIA: /assets/2026-12-29-kindle-remote-tap.png
 ALT: A tap on the Kindle goes to the home server, which changes a light or thermostat and sends back a new picture.
 
 #### LinkedIn Post
+PUBLISHED: 2026-12-30T17:01:43.165Z
+
 I asked my AI agents to help me hack an old Kindle I had in a drawer, and I didn't tell them what I wanted it for. I even asked about writing our own system software for it, so they researched that, and I didn't need it.
 
 I wanted to change the temperature at home without having to go find my phone. So I gave them the goal: a touch screen that's always visible, where one touch changes something at home. It turns a light on or off, or sets a thermostat to a temperature that's already defined, and that's it. I left out dimming, colors and one tap doing several things.
@@ -159,6 +161,8 @@ https://juanjofuchs.com/blog/old-kindle
 #Kindle #SmartHome #HomeAssistant #AIAgents
 
 #### X/Twitter Thread
+PUBLISHED: 2026-12-30T17:01:45.238Z
+
 Tweet 1:
 I asked my AI agents to help me hack an old Kindle, and I didn't tell them I wanted a remote control for my home. I even asked about writing our own system software for it, so they researched that, and I didn't need it.
 
