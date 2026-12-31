@@ -179,6 +179,8 @@ MEDIA: /assets/2026-12-29-kindle-remote-card-thu.jpg
 ALT: Close-up of the Kindle's thermostat boxes, with temperature buttons, a Heat and Cool switch and fan buttons.
 
 #### LinkedIn Post
+PUBLISHED: 2026-12-31T17:02:00.690Z
+
 I turned my old Kindle into a touch remote for the thermostats at home, and when I want to change its buttons, I draw them or just ask my AI agents.
 
 I sketched the first thermostat buttons myself. I drew them with the pen on the canvas of Command Bridge, the tool I built to talk to my agents by voice, and they read the drawing and built the buttons from it.
@@ -195,6 +197,8 @@ https://juanjofuchs.com/blog/old-kindle
 #Kindle #SmartHome #UX #AIAgents
 
 #### X/Twitter Thread
+PUBLISHED: 2026-12-31T17:02:02.349Z
+
 Tweet 1:
 I turned my old Kindle into a remote for the thermostats at home. I drew the buttons with a pen on the canvas I share with my AI agents, and they read the drawing and built the buttons from it.
 
