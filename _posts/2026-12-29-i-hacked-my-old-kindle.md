@@ -215,6 +215,8 @@ MEDIA: /assets/2026-12-29-kindle-remote-card-fri.jpg
 ALT: The Kindle asleep, with a band that says press home to wake and a dashed box marking a light as offline.
 
 #### LinkedIn Post
+PUBLISHED: 2027-01-01T17:01:42.457Z
+
 I turned my old Kindle into a remote control for the lights and thermostats at home, so I don't have to go find my phone. When it's asleep the buttons are still on the screen, so it would look ready when it isn't.
 
 It runs on battery, and with the screen awake and Wi-Fi on it lost about 3% an hour. So I chose to have it go to sleep after two minutes, that makes the battery live longer. And I asked for a message on top that says since when it's been asleep and tells you to press the home button. That wakes it up, and then you can tap.
@@ -229,6 +231,8 @@ https://juanjofuchs.com/blog/old-kindle
 #Kindle #SmartHome #EInk #AIAgents
 
 #### X/Twitter Thread
+PUBLISHED: 2027-01-01T17:01:44.402Z
+
 Tweet 1:
 I use an old Kindle as a remote control for my home, and it sleeps after two minutes to save battery. The picture stays on the screen, so I asked for a message on top that says it's asleep and to press home to wake it up.
 
